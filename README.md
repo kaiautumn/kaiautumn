@@ -1,7 +1,7 @@
 # 👋 Hi there
 
 <!-- YEAR_PROGRESS_START -->
-⏳ Year progress { █████████████████████████████▁ } 96.91 %
+⏳ Year progress { █████████████████████████████▁ } 96.96 %
 <!-- YEAR_PROGRESS_END -->
 
 ---
